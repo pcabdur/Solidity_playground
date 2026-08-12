@@ -7,6 +7,9 @@ contract SimpleStorage{
         uint256 fav;
         string name;
     }
+
+    // in here we saying string name is mapped to unit256 
+    mapping ( string => uint256)public nameTofav;
     People[] public people;
     function store(uint104 _favnum)public {
         favnum=_favnum;
@@ -22,7 +25,7 @@ contract SimpleStorage{
 
 
     function addper(string memory _name, uint256 _favnum) public {
-        People memory newper=People({fav:_favnum, name: _name});
-        people.push(newper);
+        people.push(People( _favnum,_name));
+        nameTofav[_name]=_favnum;
     }
 }

@@ -26,6 +26,25 @@
 			{
 				"inputs": [
 					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "nameTofav",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
 						"internalType": "uint256",
 						"name": "",
 						"type": "uint256"
@@ -102,11 +121,11 @@
 	},
 	"sources": {
 		"SimpleStorage.sol": {
-			"keccak256": "0xf8845d5e88d17ab24e0640db2bb00b78d4ef65aa31cfc3b6f0fb71bf514dfc18",
+			"keccak256": "0xe417589f06fc842a5c3cbd50fa70e00c3eb59f6e6676a662848046d64e7911bf",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://b9700d23798f01dec9aa5c1221576f55c1584b5a4aabcc2f194b63d9fdfac9ec",
-				"dweb:/ipfs/QmbEzcPmfgZtRBC1FX5tHrt55Hs5he56ZwR6kZw8BuKDjW"
+				"bzz-raw://db5424056622be4a0e39b5fad9dacaad77891db4aa9f9578a2ca6a745bd95563",
+				"dweb:/ipfs/QmTxQGfyTkyt5JxiNKPx2k7o52PTwLLZyF6C4fa5DXU7sk"
 			]
 		}
 	},
